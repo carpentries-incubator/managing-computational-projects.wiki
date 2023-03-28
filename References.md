@@ -1,7 +1,4 @@
 
-- [ ] check
-- [x] cd
-
 # Turing resources
 
 * The Turing Way materials: https://the-turing-way.netlify.app/welcome
@@ -10,6 +7,31 @@
 * RDS course - under development: https://github.com/alan-turing-institute/rds-course
 * Data Science Skills: https://github.com/alan-turing-institute/DataScienceSkills
 * RSE Summer School: https://github.com/alan-turing-institute/DH-RSE-Summer-School
+
+# Carpentries Resources
+
+* Genomics Lessons: https://datacarpentry.org/lessons/#genomics-workshop
+* Ecology Lessons: https://datacarpentry.org/lessons/#ecology-workshop
+
+## Current incubators, selected projects that deal with ML
+
+* https://carpentries-incubator.github.io/ml4bio-workshop/
+* https://carpentries-incubator.github.io/machine-learning-novice-python/
+* https://carpentries-incubator.github.io/machine-learning-novice-sklearn/
+* http://datascibc.org/Data-Science-for-Docs/
+* https://carpentries-incubator.github.io/machine-learning-librarians-archivists/
+* https://carpentries-incubator.github.io/bioc-intro/
+
+##  Packaging and publishing
+
+* https://carpentries-incubator.github.io/introduction-to-conda-for-data-scientists/
+* https://carpentries-incubator.github.io/python-packaging-publishing/
+
+## different levels of cloud computing and HPC training materials
+
+* http://www.hpc-carpentry.org/
+* https://carpentries-incubator.github.io/hpc-intro/
+***
 
 # Other related courses
 
@@ -26,28 +48,3 @@
 * [Foundations of Open Science Skills 2021](https://learning.cyverse.org/projects/cyverse-foss/en/latest/index.html)
 * Markowetz, F. (2017). [All biology is computational biology](https://journals.plos.org/plosbiology/article/metrics?id=10.1371/journal.pbio.2002050#citedHeader). PLoS Biol., 15(3), e2002050. doi: 10.1371/journal.pbio.2002050).
 * [EOSC-Pillar RDM training catalogue](https://eosc-pillar.d4science.org/web/eoscpillartrainingandsupport/catalogue), potentially anything here is relevant (The Turing Way is listed there)
-
-# Carpentries Resources
-
-* Genomics Lessons: https://datacarpentry.org/lessons/#genomics-workshop
-* Ecology Lessons: https://datacarpentry.org/lessons/#ecology-workshop
-
-## Current incubators, selected projects that deal with ML
-
-* https://carpentries-incubator.github.io/ml4bio-workshop/
-* https://carpentries-incubator.github.io/machine-learning-novice-python/
-* https://carpentries-incubator.github.io/machine-learning-novice-sklearn/
-* http://datascibc.org/Data-Science-for-Docs/
-* https://carpentries-incubator.github.io/machine-learning-librarians-archivists/
-* https://carpentries-incubator.github.io/bioc-intro/
-
-#  Packaging and publishing
-
-* https://carpentries-incubator.github.io/introduction-to-conda-for-data-scientists/
-* https://carpentries-incubator.github.io/python-packaging-publishing/
-
-# different levels of cloud computing and HPC training materials
-
-* http://www.hpc-carpentry.org/
-* https://carpentries-incubator.github.io/hpc-intro/
-***
